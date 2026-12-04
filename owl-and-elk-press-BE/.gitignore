@@ -8,7 +8,7 @@
 **/appsettings.json
 **/appsettings.*.json
 
-*.env
+*.env*
 *.env.*
 *.pem
 *.key

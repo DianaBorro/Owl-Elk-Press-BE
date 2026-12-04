@@ -13,6 +13,9 @@ public class TestWebApplicationFactory<TProgram> : WebApplicationFactory<TProgra
     protected override void ConfigureWebHost(IWebHostBuilder builder)
     {
         builder.UseEnvironment("Test");
+        builder.UseSetting("Authentication:Google:ClientId", "test-client-id");
+        builder.UseSetting("Authentication:Google:ClientSecret", "test-client-secret");
+        builder.UseSetting("Stripe:SecretKey", "sk_test_dummy");
 
         builder.ConfigureAppConfiguration((context, configBuilder) =>
         {
