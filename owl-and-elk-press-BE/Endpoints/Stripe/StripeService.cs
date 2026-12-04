@@ -15,7 +15,7 @@ public class StripeService : IStripeService
         var options = new SessionCreateOptions
         {
             Mode = "payment",
-            SuccessUrl = "https://owlandelkpress.com{CHECKOUT_SESSION_ID}",
+            SuccessUrl = "https://owlandelkpress.com/?session_id={CHECKOUT_SESSION_ID}",
             CancelUrl = "https://owlandelkpress.com",
             LineItems = new List<SessionLineItemOptions>
             {

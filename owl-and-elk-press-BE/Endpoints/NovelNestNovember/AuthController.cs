@@ -11,9 +11,10 @@ namespace owl_and_elk_press_BE.Endpoints.NovelNestNovember;
         [HttpGet("google")]
         public IActionResult SignInWithGoogle()
         {
+            HttpContext.Request.Scheme = "https";
             var properties = new AuthenticationProperties 
             { 
-                RedirectUri = Url.Action("GoogleCallback") 
+                RedirectUri = "https://owl-elk-press-be.onrender.com/api/v1/auth/google-callback"
             };
             
             return Challenge(properties, GoogleDefaults.AuthenticationScheme);
